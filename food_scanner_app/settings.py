@@ -199,11 +199,11 @@ else:
     DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 SITE_ID = 1
 CSRF_TRUSTED_ORIGINS = [
-    'https://food-scanner-app-production-ce4d.up.railway.app',
+    'https://food-scanner-app-production-975104d5.up.railway.app',
     'http://127.0.0.1:8000',
 ]
 if os.environ.get('DJANGO_ENV') == 'production':
-    FRONTEND_DOMAIN = 'https://food-scanner-app-production-ce4d.up.railway.app'
+    FRONTEND_DOMAIN = 'https://food-scanner-app-production-975104d5.up.railway.app'
 else:
     FRONTEND_DOMAIN = 'http://127.0.0.1:8000'
 
